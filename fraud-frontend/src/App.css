@@ -1,0 +1,136 @@
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+  margin-bottom: 30px;
+}
+
+.card h2 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+
+.form-group input {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: #334155;
+  color: #fff;
+  transition: 0.2s ease;
+}
+
+.form-group input:focus {
+  box-shadow: 0 0 0 2px #38bdf8;
+  background: #3b4c63;
+}
+
+.checkbox-group {
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.checkbox-group input {
+  margin-right: 8px;
+  accent-color: #38bdf8;
+}
+
+.btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: black;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.4);
+}
+
+.close-btn {
+  margin-top: 20px;
+  background: #334155;
+  color: white;
+}
+
+.close-btn:hover {
+  box-shadow: none;
+}
+
+.modal-overlay {
+  position: static;
+  background: transparent;
+  display: block;
+  margin-top: 20px;
+}
+
+.modal {
+  width: 100%;
+  background: #020617;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+  animation: none;
+}
+
+.modal h3 {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.terminal {
+  background: #000;
+  padding: 15px;
+  border-radius: 10px;
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  height: 280px;
+  overflow-y: auto;
+  box-shadow: inset 0 0 15px rgba(0, 255, 0, 0.05);
+}
+
+.log-line {
+  margin-bottom: 8px;
+  color: #cbd5e1;
+  word-wrap: break-word;
+}
+
+.allow {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+.block {
+  color: #ef4444;
+  font-weight: bold;
+}
+
+.twofa {
+  color: #facc15;
+  font-weight: bold;
+}

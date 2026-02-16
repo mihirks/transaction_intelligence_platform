@@ -1,0 +1,7 @@
+{
+    "model": "fraud_lgbm",
+    "validation_roc_auc": 0.99992,
+    "validation_pr_auc": 0.998413,
+    "num_features": 9,
+    "num_boost_round": 0
+}

@@ -1,0 +1,35 @@
+spring:
+
+  datasource:
+    url: jdbc:postgresql://postgres:5432/tip_db
+    username: tip_user
+    password: tip_pass
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  data:
+    redis:
+      host: redis
+      port: 6379
+    
+
+kafka:
+  bootstrap-servers: kafka:9092
+
+  producer:
+    key-serializer: org.apache.kafka.common.serialization.StringSerializer
+    value-serializer: org.apache.kafka.common.serialization.StringSerializer
+
+  consumer:
+    group-id: fraud-group
+    auto-offset-reset: earliest
+    key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+    value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+    properties:
+            spring.json.trusted.packages=*
+
+ml:
+  url: http://ml-service:8000/predict
